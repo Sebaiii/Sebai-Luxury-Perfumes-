@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>السباعي للعطور الفخمة – Seba3i Luxe Parfums</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    
+    <style>
+        :root {
+            --black: #0a0a0a;
+            --dark: #111111;
+            --gold: #D4AF37;
+            --gold-dark: #b8972e;
+            --yellow-gold: #e6c567;
+            --white: #f8f8f8;
+            --text: #e0e0e0;
+        }
+        
+        * { margin:0; padding:0; box-sizing:border-box; }
+        
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background: var(--black);
+            color: var(--text);
+            line-height: 1.7;
+            direction: rtl;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 15px; }
+        
+        /* Hero */
+   #hero {
+    height: 100vh;
+    min-height: 680px;
+    /* تم استبدال الرابط القديم بالرابط الجديد الخاص بك */
+    background: linear-gradient(rgba(10,10,10,0.85), rgba(10,10,10,0.7)), 
+                url('https://i.ibb.co/bgL9LX32/grok-1769963501548.jpg') 
+                center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+}
+
+        }
+        
+        .hero-content { z-index: 2; padding: 20px; }
+        .hero-title { font-size: clamp(3rem, 8vw, 5.5rem); color: var(--gold); margin-bottom: 1rem; text-shadow: 0 5px 25px rgba(0,0,0,0.9); }
+        .hero-desc { font-size: clamp(1.2rem, 4vw, 1.6rem); margin-bottom: 2.5rem; max-width: 800px; margin: 0 auto 2.5rem; }
+        
+        .btn {
+            display: inline-block;
+            padding: 14px 40px;
+            margin: 12px 8px;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.35s ease;
+            border: 2px solid var(--gold);
+        }
+        
+        .btn-primary { background: var(--gold); color: #000; }
+        .btn-primary:hover { background: var(--gold-dark); color: white; transform: scale(1.05); }
+        .btn-whatsapp { background: var(--yellow-gold); color: #000; border-color: var(--yellow-gold); }
+        .btn-whatsapp:hover { background: #d4af37; transform: scale(1.05); }
+        
+        /* Section Title */
+        .section-title {
+            text-align: center;
+            font-size: clamp(2.5rem, 6vw, 3.8rem);
+            color: var(--gold);
+            margin: 80px 0 50px;
+            position: relative;
+        }
+        .section-title::after {
+            content: ''; width: 100px; height: 4px; background: var(--gold);
+            position: absolute; bottom: -12px; left: 50%; transform: translateX(-50%);
+        }
+        
+        /* Products Grid */
+        #products { padding: 60px 0; }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 35px;
+        }
+        
+        .product-card {
+            background: #0d0d0d;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(212,175,55,0.12);
+            transition: all 0.4s;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-card:hover { transform: translateY(-12px); box-shadow: 0 20px 40px rgba(0,0,0,0.7); border-color: var(--gold); }
+        .product-img { width: 100%; height: 350px; object-fit: cover; }
+        .product-info { padding: 25px; text-align: center; flex-grow: 1; }
+        .product-name { font-size: 1.8rem; color: var(--gold); margin-bottom: 8px; }
+        .product-desc { font-size: 1.05rem; opacity: 0.85; margin-bottom: 15px; }
+        .product-price { font-size: 1.5rem; font-weight: bold; color: white; margin-bottom: 20px; }
+        
+        /* Testimonials */
+        #testimonials { padding: 80px 0; background: #080808; }
+        .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .testimonial { background: #111; padding: 35px 25px; border-radius: 20px; border: 1px solid rgba(212,175,55,0.1); text-align: center; }
+        .stars { color: var(--gold); margin-bottom: 15px; font-size: 0.9rem; }
+        
+        /* Features */
+        #why { padding: 80px 0; text-align: center; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+        .feature-icon { font-size: 3.5rem; color: var(--gold); margin-bottom: 20px; }
+
+        /* Floating WhatsApp */
+        .whatsapp-float {
+            position: fixed; bottom: 25px; right: 25px;
+            background: #25D366; color: white;
+            width: 65px; height: 65px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 2.2rem; z-index: 1000; transition: 0.3s;
+        }
+        .whatsapp-float:hover { transform: scale(1.1); }
+        
+        footer { background: #000; padding: 50px 0; text-align: center; border-top: 1px solid rgba(212,175,55,0.15); }
+        .social a { color: var(--gold); font-size: 2rem; margin: 0 20px; transition: 0.3s; }
+        
+        .fade-in { opacity: 0; transform: translateY(30px); transition: 0.8s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/212658345072?text=مرحبا%20السباعي،%20أريد%20الاستفسار%20عن%20العطور" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <section id="hero">
+        <div class="hero-content container">
+            <h1 class="hero-title">السباعي للعطور الفخمة</h1>
+            <p class="hero-desc">عطور أصلية 100% • روائح شرقية وعالمية فاخرة • تليق بالأنيقين فقط</p>
+            <div>
+                <a href="#products" class="btn btn-primary">تسوق المجموعة</a>
+                <a href="#contact" class="btn btn-whatsapp">تواصل معنا الآن</a>
+            </div>
+        </div>
+    </section>
+
+<section id="products">
+    <div class="container">
+        <section id="fast-payment" style="background: #0d0d0d; padding: 40px 20px; text-align: center; font-family: 'Tajawal', sans-serif;">
+            
+            <div style="max-width: 400px; margin: 0 auto; background: #111; padding: 30px; border-radius: 20px; border: 1px solid #D4AF37; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                
+                <div style="margin-bottom: 20px; display: flex; justify-content: center; gap: 10px; align-items: center; opacity: 0.9;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" height="20" alt="Visa">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" height="25" alt="Mastercard">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" height="20" alt="PayPal">
+                </div>
+
+                <h3 style="color: #D4AF37; margin-bottom: 15px; font-size: 1.4rem;">الدفع الآمن بالبطاقة</h3>
+                
+                <div style="position: relative; margin-bottom: 20px;">
+                    <input type="number" id="custom-amount" placeholder="0.00" 
+                           style="width: 100%; padding: 15px; background: #000; border: 1px solid #333; color: #fff; border-radius: 10px; font-size: 1.5rem; text-align: center; outline: none; border-left: 4px solid #D4AF37;">
+                </div>
+                
+                <div id="paypal-button-container"></div>
+                
+                <p style="color: #555; font-size: 0.75rem; margin-top: 15px; text-transform: uppercase;">Protected by 256-bit SSL Encryption</p>
+            </div>
+
+            <script src="https://www.paypal.com/sdk/js?client-id=ZycvZQNL0fv6umFrd4ToIijdo83UgvFM-VUCN5SP&currency=USD"></script>
+
+            <script>
+                paypal.Buttons({
+                    style: {
+                        layout: 'vertical',
+                        color:  'gold',
+                        shape:  'rect',
+                        label:  'pay',
+                        height: 48
+                    },
+                    createOrder: function(data, actions) {
+                        var amount = document.getElementById('custom-amount').value;
+                        if (!amount || amount <= 0) {
+                            alert("يرجى إدخال مبلغ الدفع أولاً");
+                            return;
+                        }
+                        return actions.order.create({
+                            purchase_units: [{
+                                amount: { value: amount }
+                            }]
+                        });
+                    },
+                    onApprove: function(data, actions) {
+                        return actions.order.capture().then(function(details) {
+                            alert('تمت العملية بنجاح! شكراً لك، ' + details.payer.name.given_name);
+                        });
+                    }
+                }).render('#paypal-button-container');
+            </script>
+        </section>
+    </div>
+</section>
+
+            <h2 class="section-title">مجموعتنا المميزة</h2>
+            <div class="products-grid">
+                
+                <div class="product-card fade-in">
+                    <img src="https://i.ibb.co/TxwVq9fY/grok-1769948512532.jpg" alt="Oud Royal" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Oud Royal</h3>
+                        <p class="product-desc">العود الملكي الفاخر مع لمسات من البخور والجلود المعتقة</p>
+                        <div class="product-price">990 درهم</div>
+                        <a href="https://wa.me/212658345072?text=أريد%20طلب%20عطر%20Oud%20Royal" class="btn btn-whatsapp">اطلب عبر الواتساب</a>
+                    </div>
+                </div>
+
+                <div class="product-card fade-in">
+                    <img src="https://i.ibb.co/SwtpgBrK/grok-image-b5wfbh.jpg" alt="Saffron Luxe" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Saffron Luxe</h3>
+                        <p class="product-desc">زعفران إيراني مع عنبر وجلد فاخر</p>
+                        <div class="product-price">1189 درهم</div>
+                        <a href="https://wa.me/212658345072?text=أريد%20طلب%20عطر%20Saffron%20Luxe" class="btn btn-whatsapp">اطلب عبر الواتساب</a>
+                    </div>
+                </div>
+
+                <div class="product-card fade-in">
+                    <img src="https://i.ibb.co/BHQNmsKC/grok-image-xy0maw9.jpg" alt="Coco Noir" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Coco Noir Luxe</h3>
+                        <p class="product-desc">عطر أسود مغناطيسي بلمسات زهرية وعنبرية</p>
+                        <div class="product-price">949 درهم</div>
+                        <a href="https://wa.me/212658345072?text=أريد%20طلب%20عطر%20Coco%20Noir%20Luxe" class="btn btn-whatsapp">اطلب عبر الواتساب</a>
+                    </div>
+                </div>
+
+                <div class="product-card fade-in">
+                    <img src="https://luxuryscent.co.uk/cdn/shop/files/Black-Gold-Banar.png?v=1768823196&width=2400" alt="Black Gold" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Black Gold</h3>
+                        <p class="product-desc">عود أسود وتوابل ذهبية – توازن مثالي للقوة</p>
+                        <div class="product-price">1200 درهم</div>
+                        <a href="https://wa.me/212658345072?text=أريد%20طلب%20عطر%20Black%20Gold" class="btn btn-whatsapp">اطلب عبر الواتساب</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <div class="container">
+            <section id="moroccan-scents" style="padding: 60px 0; background: linear-gradient(to bottom, #0a0a0a, #111);">
+    <div class="container">
+        <h2 class="section-title">تشكيلة الروائح المغربية</h2>
+        <p style="text-align: center; margin-bottom: 50px; opacity: 0.8; font-size: 1.2rem;">نسمات من قلب الأطلس ورياضات مراكش</p>
+        
+        <div class="products-grid">
+            
+            <div class="product-card fade-in">
+                <img <a href="https://ibb.co/4w2MRzZ7"><img src="https://i.ibb.co/TD1RM6Bk/1769952523016-edit-507355491681508.jpg" alt="1769952523016-edit-507355491681508" border="0"></a>
+                <div class="product-info">
+                    <h3 class="product-name">Zhar Marrakech</h3>
+                    <p class="product-desc">ريحة الزهر المقطر مع لمسة من البرغموت المنعش.. بحال إلا جالس فشي رياض فمراكش</p>
+                    <div class="product-price">650 درهم</div>
+                    <a href="https://wa.me/212658345072?text=أريد%20طلب%20عطر%20Zhar%20Marrakech" class="btn btn-whatsapp">اطلب عبر الواتساب</a>
+                </div>
+            </div>
+
+            <div class="product-card fade-in">
+                <img <a href="https://ibb.co/4n6t2R9q"><img src="https://i.ibb.co/LXLRrdbF/grok-image-xvl5niz.jpg" alt="grok-image-xvl5niz" border="0"></a>
+                <div class="product-info">
+                    <h3 class="product-name">Atlas Oud</h3>
+                    <p class="product-desc">خشب الأرز من جبال الأطلس مع العود المعتق.. ريحة ديال الهيبة والوقار</p>
+                    <div class="product-price">1250 درهم</div>
+                    <a href="https://wa.me/212658345072?text=أريد%20طلب%20عطر%20Atlas%20Oud" class="btn btn-whatsapp">اطلب عبر الواتساب</a>
+                </div>
+            </div>
+
+            <div class="product-card fade-in">
+                <img <a <a href="https://ibb.co/tTb4XQqH"><img src="https://i.ibb.co/gLD3VmSr/1769951783024-edit-506775214771938.jpg" alt="1769951783024-edit-506775214771938" border="0"></a>       <div class="product-info">
+                    <h3 class="product-name">Rose de M'Gouna</h3>
+                    <p class="product-desc">خلاصة الورد المغربي الأصيل مع لمسة خفيفة من المسك الأبيض</p>
+                    <div class="product-price">720 درهم</div>
+                    <a href="https://wa.me/212658345072?text=أريد%20طلب%20عطر%20Rose%20de%20M'Gouna" class="btn btn-whatsapp">اطلب عبر الواتساب</a>
+                </div>
+            </div>
+
+            <div class="product-card fade-in">
+                <img <a href="https://ibb.co/23b6Z3mC"><img src="https://i.ibb.co/9HMvZHz1/1769953014062-edit-507834333403200.jpg" alt="1769953014062-edit-507834333403200" border="0"></a>
+                <div class="product-info">
+                    <h3 class="product-name">Musk Al-Maghreb</h3>
+                    <p class="product-desc">المسك الحر الصافي مع قطرات من العنبر المغربي.. ريحة النقاء والصفاء</p>
+                    <div class="product-price">890 درهم</div>
+                    <a href="https://wa.me/212658345072?text=أريد%20طلب%20عطر%20Musk%20Al-Maghreb" class="btn btn-whatsapp">اطلب عبر الواتساب</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section id="products">
+    <div class="container">
+        <section id="fast-payment" style="background: #0d0d0d; padding: 40px 20px; text-align: center; font-family: 'Tajawal', sans-serif;">
+            
+            <div style="max-width: 400px; margin: 0 auto; background: #111; padding: 30px; border-radius: 20px; border: 1px solid #D4AF37; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                
+                <div style="margin-bottom: 20px; display: flex; justify-content: center; gap: 10px; align-items: center; opacity: 0.9;">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" height="20" alt="Visa">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" height="25" alt="Mastercard">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" height="20" alt="PayPal">
+                </div>
+
+                <h3 style="color: #D4AF37; margin-bottom: 15px; font-size: 1.4rem;">الدفع الآمن بالبطاقة</h3>
+                
+                <div style="position: relative; margin-bottom: 20px;">
+                    <input type="number" id="custom-amount" placeholder="0.00" 
+                           style="width: 100%; padding: 15px; background: #000; border: 1px solid #333; color: #fff; border-radius: 10px; font-size: 1.5rem; text-align: center; outline: none; border-left: 4px solid #D4AF37;">
+                </div>
+                
+                <div id="paypal-button-container"></div>
+                
+                <p style="color: #555; font-size: 0.75rem; margin-top: 15px; text-transform: uppercase;">Protected by 256-bit SSL Encryption</p>
+            </div>
+
+            <script src="https://www.paypal.com/sdk/js?client-id=ZycvZQNL0fv6umFrd4ToIijdo83UgvFM-VUCN5SP&currency=USD"></script>
+
+            <script>
+                paypal.Buttons({
+                    style: {
+                        layout: 'vertical',
+                        color:  'gold',
+                        shape:  'rect',
+                        label:  'pay',
+                        height: 48
+                    },
+                    createOrder: function(data, actions) {
+                        var amount = document.getElementById('custom-amount').value;
+                        if (!amount || amount <= 0) {
+                            alert("يرجى إدخال مبلغ الدفع أولاً");
+                            return;
+                        }
+                        return actions.order.create({
+                            purchase_units: [{
+                                amount: { value: amount }
+                            }]
+                        });
+                    },
+                    onApprove: function(data, actions) {
+                        return actions.order.capture().then(function(details) {
+                            alert('تمت العملية بنجاح! شكراً لك، ' + details.payer.name.given_name);
+                        });
+                    }
+                }).render('#paypal-button-container');
+            </script>
+        </section>
+    </div>
+</section>
+
+
+    
+
+
+            <section id="testimonials">
+    <div class="container">
+     <section class="testimonials-section">
+         
+    <h2 class="section-title">شنو قالو الكليان؟</h2>
+    <div class="testimonials-grid">
+        
+        <div class="testimonial fade-in">
+            <div class="testimonial-user">
+                <img <a href="https://ibb.co/Mx33KVMb"><img src="https://i.ibb.co/Mx33KVMb/IMG-20260201-162820-193.jpg" alt="IMG-20260201-162820-193" border="0"></a>
+                <div class="user-info">
+              <h4 style="color: var(--gold); margin-top: 10px;">نادين العمراوي، كازا</h4>
+                </div>
+            </div>
+            <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"خديت **Oud Royal** الصراحة ريحتو هربانة بزااف وكاتبقى لاصقة. تبارك الله عليكم!"</p>
+        </div>
+
+        <div class="testimonial fade-in">
+            <div class="testimonial-user">
+                <img <a href="https://ibb.co/h1csnQpH"><img src="https://i.ibb.co/h1csnQpH/IMG-20260201-162052-712.jpg" alt="IMG-20260201-162052-712" border="0"></a>
+                <div class="user-info">
+              <h4 style="color: var(--gold); margin-top: 10px;">منصف الصديق، طنجة </h4>
+                </div>
+            </div>
+            <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p> ** atlas oud** 
+               الرويحة يا سلام شكرا </p>
+        </div>
+
+        <div class="testimonial fade-in">
+            <div class="testimonial-user">
+                <img src="https://i.ibb.co/Lh6P4647/IMG-20251116-221750-067.jpg" alt="أيوب الشاوني" class="user-img">
+                <div class="user-info">
+                    <h4 style="color: var(--gold); margin-top: 10px;">أيوب الشاوني، شفشاون</h4>
+                </div>
+            </div>
+            <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"وصلني **Saffron Luxe**، شكرا خويا السباعي على هاذ الريحة الجميلة او الجودة واعرة بزااف وتوصيل كان سريع لشفشاون."</p>
+        </div>
+
+        <div class="testimonial fade-in">
+            <div class="testimonial-user">
+                <img <a href="https://ibb.co/rfm3WW3Z"><img src="https://i.ibb.co/rfm3WW3Z/Screenshot-20260120-232130-com-whatsapp.jpg" alt="Screenshot-20260120-232130-com-whatsapp" border="0"></a>
+                <div class="user-info">
+                <h4 style="color: var(--gold); margin-top: 10px;"> فاطمة ، وزان</h4>
+                </div>
+            </div>
+            <div class="stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p>"**Coco Noir Luxe** خطييير، ريحتو فخمة بزاف. عجبني حتى التغليف كيبان بريستيج."</p>
+        </div>
+
+    </div>
+</section>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>صفحة التقييمات الفاخرة</title>
+    <style>
+        /* كود الـ CSS اللي كيعطي الألوان والنجوم */
+        .premium-feedback {
+            padding: 60px 20px;
+            background-color: #0a0a0a;
+            font-family: Arial, sans-serif;
+        }
+
+        .feedback-card {
+            max-width: 550px;
+            margin: 0 auto;
+            background: linear-gradient(145deg, #1a1a1a, #111111);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid #d4af3733;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        .feedback-card h3 { color: #d4af37; font-size: 28px; margin-bottom: 10px; }
+        .feedback-card p { color: #888; margin-bottom: 30px; }
+
+        .input-row { display: flex; gap: 15px; margin-bottom: 20px; }
+
+        .luxury-input {
+            width: 100%;
+            background: #222;
+            border: 1px solid #333;
+            padding: 15px;
+            color: #fff;
+            border-radius: 10px;
+            outline: none;
+        }
+
+        /* سحر النجوم بالـ CSS فقط */
+        .star-rating {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .star-rating input { display: none; }
+
+        .star-rating label {
+            font-size: 40px;
+            color: #444;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        /* تعبئة النجوم عند المرور أو الاختيار */
+        .star-rating label:hover,
+        .star-rating label:hover ~ label,
+        .star-rating input:checked ~ label {
+            color: #ffcc00;
+        }
+
+        .gold-btn {
+            width: 100%;
+            background: linear-gradient(45deg, #d4af37, #f2d06b);
+            color: #000;
+            border: none;
+            padding: 18px;
+            border-radius: 12px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="premium-feedback">
+        <div class="feedback-card">
+            <h3>شاركنا هيبتك</h3>
+            <p>رأيك هو سر جودتنا</p>
+            
+            <form>
+                <div class="input-row">
+                    <input type="text" placeholder="الإسم الكامل" class="luxury-input" required>
+                    <input type="text" placeholder="المدينة" class="luxury-input" required>
+                </div>
+
+                <div class="star-rating">
+                    <input type="radio" name="stars" id="star-5" value="5"><label for="star-5">★</label>
+                    <input type="radio" name="stars" id="star-4" value="4"><label for="star-4">★</label>
+                    <input type="radio" name="stars" id="star-3" value="3"><label for="star-3">★</label>
+                    <input type="radio" name="stars" id="star-2" value="2"><label for="star-2">★</label>
+                    <input type="radio" name="stars" id="star-1" value="1"><label for="star-1">★</label>
+                </div>
+
+                <textarea placeholder="أكتب رأيك هنا..." class="luxury-input" rows="4" style="width: 94%;" required></textarea>
+                
+                <button type="submit" class="gold-btn">إرسال التقييم</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+</html>
+
+
+            <h2 class="section-title">لماذا السباعي؟</h2>
+            <div class="features">
+                <div class="fade-in">
+                    <i class="fas fa-certificate feature-icon"></i>
+                    <h3>أصلية مضمونة</h3>
+                    <p>عطور أصلية من دور عالمية</p>
+                </div>
+                <div class="fade-in">
+                    <i class="fas fa-truck-fast feature-icon"></i>
+                    <h3>شحن سريع</h3>
+                    <p>توصيل لكل المدن المغربية</p>
+                </div>
+                <div class="fade-in">
+                    <i class="fas fa-hand-holding-dollar feature-icon"></i>
+                    <h3>دفع عند الاستلام</h3>
+                    <p>خلص ملي توصلك الأمانة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <section id="contact" style="padding: 100px 0; text-align: center;">
+        <div class="container">
+            <h2 class="section-title">اطلب الآن</h2>
+            <a href="https://wa.me/212658345072" class="btn btn-whatsapp" style="font-size: 1.5rem; padding: 20px 60px;">
+                <i class="fab fa-whatsapp"></i> اطلب عبر الواتساب
+            </a>
+         <section id="contact" style="padding: 40px 0; text-align: center;">
+    <h2 style="color: var(--gold); margin-bottom: 20px;">تابعونا على إنستغرام</h2>
+    
+    <a href="https://www.instagram.com/sebai_i1/" target="_blank" class="instagram-profile">
+        <i class="fab fa-instagram"></i>
+        <span>@sebai_i1</span>
+    </a>
+</section>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 السباعي للعطور الفخمة – جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script>
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
+</html>
